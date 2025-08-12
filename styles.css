@@ -1,0 +1,168 @@
+/* Reset and base styles */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Roboto Serif', serif;    
+    background-color: rgb(245, 132, 132);
+    color: #7b9ad4;
+}
+
+.page-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #ebebeb;
+}
+
+/* Container holding side panel and main panel side-by-side */
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    height: 100vh; /* full viewport height */
+    padding: 5px;
+    gap: 10px;
+}
+
+/* Side panel styling */
+.side-panel {
+    flex: 1; /* 1 part out of 3 */
+    background-color: #ea9999ff;
+    border-radius: 5px;
+    padding: 15px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+    overflow-y: auto;
+}
+
+/* Main panel styling */
+.main-panel {
+    flex: 2; /* 2 parts out of 3 */
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 15px;
+    box-shadow: 0 0 0px rgba(0,0,0,0.1);
+    overflow-y: auto;
+}
+
+/* Titles */
+.title {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #222;
+}
+
+.title#employee-name-title {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-weight: 900;
+    text-align: center;
+    color: #2f2f2f;  
+}
+
+.title#personal-statement-title, .title#work-experience-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+    text-decoration: underline;
+    color: #2f2f2f;  
+}
+
+.title#education-title, .title#skills-title, .title#projects-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+    color: #ffffff;  
+}
+
+/* Info text */
+.info {
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    color: #555;
+}
+
+.info#email, .info#phone-num {
+    margin-top: 0;
+    margin-bottom: 0px;
+    line-height: 1.4;
+    font-weight: 600;
+    font-size: 15px;
+    color: #2f2f2f; 
+}
+
+.info#ps-info, .info#we-info {
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    font-weight: 500;
+    font-size: 15px;
+    color: #2f2f2f; 
+}
+
+.info#education-info, .info#skills-info, .info#projects-info {
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    font-weight: 500;
+    font-size: 15px;
+    color: #ffffff;  
+}
+
+/* Contacts styling */
+.contact-list {
+  width: fit-content; 
+  margin: 0 auto;      
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-align: left;    
+}
+
+/* Pictures/icons */
+.picture {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.picture#mail-logo, .picture#phone-logo {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.picture#employee-photo {
+    width: 80px;
+    height: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+    border-radius: 15px; 
+}
+
+/* Horizontal separators */
+.text-separator {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 15px 0;
+}
+
+.text-separator#sp-1-ts {
+    border: none;
+    border-top: 1px solid #d98989;
+    margin: 15px 0;
+}
